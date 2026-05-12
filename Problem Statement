@@ -1,0 +1,61 @@
+GreenFingers: SDG 15 Mobile Application
+Name: Savenyaa Diviyah a/p Ponneandran 
+Matriks Number: A210766
+
+Project Title
+GreenFingers: Plant Care & Sustainability Mobile Application
+
+SDG 15: Life on Land
+SDG 15 focuses on protecting terrestrial ecosystems, conserving biodiversity, and encouraging sustainable interaction with nature and plant life.
+
+Problem Statement
+Many individuals express interest in indoor gardening and plant cultivation, particularly in urban environments. However, users often lack the specific knowledge required for proper plant care, such as precise watering schedules, sunlight requirements, and general maintenance routines. Inconsistent care and inadequate monitoring frequently lead to plant mortality.
+This lack of success in plant care reduces public engagement with biodiversity and discourages the adoption of sustainable habits. Over time, this contributes to a decreased awareness of environmental conservation and the importance of protecting plant ecosystems.
+This issue directly relates to SDG 15: Life on Land, which promotes environmental sustainability and biodiversity conservation. By providing tools that encourage consistent plant care, we can increase environmental awareness and support the transition toward greener, more sustainable lifestyles.
+Proposed Solution
+To address these challenges, this project introduces GreenFingers, a mobile application developed using Jetpack Compose and Material Design principles.
+
+The application facilitates plant management through a streamlined, user-friendly interface. Key functionalities include:
+1. Recording plant information and specifications.
+2. Organizing and viewing saved plant collections.
+3. Tracking essential plant care tasks and maintenance.
+4. Maintaining a digital journal for plant growth and observations.
+5. Ensuring seamless transitions between application modules via Navigation Compose.
+
+
+Technically, the application utilizes a shared ViewModel to manage state across various screens. This ensures that data entered in one module is accurately reflected and updated throughout the application in real-time.
+
+Main Features
+1. Home Dashboard: Features information regarding SDG awareness and project goals.
+2. Registration Module: A dedicated interface for adding new plant entries.
+3. Collection Gallery: A centralized view for monitoring all saved plant profiles.
+4. Plant Journal: A feature for recording chronological plant care notes.
+5. Task Management: A checklist system for tracking daily plant maintenance.
+6. Modern Navigation: Implementation of Navigation Compose for a multi-screen workflow.
+7. State Management: Integration of a ViewModel to ensure data persistence across the UI.
+
+Add Plant Screen:
+Allows users to enter and save plant details such as name, sunlight needs, and watering frequency.
+Plant Collection Screen:
+Displays the list of saved plants added by the user.
+Plant Detail Screen:
+Shows complete information about a selected plant.
+Journal Screen:
+Allows users to add and view plant care journal notes.
+Tasks Screen:
+Displays plant care tasks such as watering reminders and maintenance tracking.
+
+
+Expected Impact
+GreenFingers aims to cultivate better plant care habits while fostering a deeper understanding of biodiversity. By providing a digital platform for monitoring botanical health, the application supports SDG 15 through actionable, small-scale sustainable living practices.
+
+Technologies Used
+Language: Kotlin
+UI Framework: Jetpack Compose (Material Design 3)
+Navigation: Navigation Compose
+Architecture: ViewModel (Shared State Management)
+
+
+Conclusion
+GreenFingers is a functional SDG-based mobile application that demonstrates core Android development concepts, including modern UI design, structured navigation, and shared state management. The project serves as a practical implementation of SDG 15 by encouraging sustainable habits and promoting the conservation of life on land through technology.
+
